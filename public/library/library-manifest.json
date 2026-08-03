@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "scope": "D001 only",
+  "document": "D001",
+  "glyphCount": 26617,
+  "pngGlyphCount": 227,
+  "includes": [
+    "glyphs_v3",
+    "png",
+    "metadata"
+  ],
+  "excludes": [
+    "source-pdfs",
+    "page-images",
+    "overlays",
+    "vectors",
+    "svg"
+  ]
+}

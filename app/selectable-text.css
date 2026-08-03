@@ -1,0 +1,8 @@
+.glyph-meta,
+.glyph-meta span {
+  user-select: text;
+}
+
+.glyph-meta span {
+  cursor: text;
+}
